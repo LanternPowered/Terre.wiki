@@ -11,3 +11,16 @@ __Note__: At this time, only snapshots versions are available. The application i
     java -Xms256M -Xmx2G -jar terre.jar
     ```
     __Note__: The Xms and Xmx parameters are used to tune how much memory can be allocated by the application. Xms in the minimum and Xmx is the maximum, you may need to tweak this later.
+ 4. Execute the script when located inside the directory, from the commandline using `./start.sh`, `./start.bat` or by double clicking on the script.
+ 5. If everything was setup correctly, Terre should now be running. Terre should have created some extra files and directories, your `my-terre` directory will now look like:
+    ```
+    my-terre/
+    ├─ config/
+    │  └─ config.yaml
+    ├─ logs/
+    │  └─ latest.log
+    ├─ plugins/
+    ├─ terre.jar
+    └─ start.bat
+    ```
+ 6. You can now stop Terre by executing the `shutdown` command in the Terre console, or by pressing `Ctrl-C`. You can now start configuring Terre.

@@ -6,3 +6,4 @@ This wiki will help you setup your Terre proxy, the following topics will guide 
 * Setting up a multi-world server
 * Setting up a cross-play server (desktop + mobile)
 * Developing plugins
+* Getting started with kubernetes + helm

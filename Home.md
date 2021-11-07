@@ -2,7 +2,9 @@
 
 Terre is a proxy server for Terraria that can be used for multi-world and cross-play (desktop + mobile) setups. It is a standalone application that you will be running alongside your Terraria servers. Before getting started with setting up your own proxy, you will need to understand how it works.
 
-The following figure gives an overview of the setup of Terre. On the left hand side you can see the traditional setup with a single Terraria server. On the right hand side you can see a setup of Terre. The Terraria client will connect to the Terre proxy which will then decide how to redirect you to one of your configured Terraria servers. In this setup, every Terraria server can be considered a "world". Terre allows you to switch between these servers resulting in a "multi-world" setup. It is also possible to have a single Terraria server behind Terre, if you want to setup a cross-play server or if you want to use one of the plugins. There is no limit to the number of Terraria servers that can be used, besides hardware limitations.
+The following figure gives an overview of the setup of Terre. On the left hand side you can see the traditional setup with a single Terraria server. On the right hand side you can see a setup of Terre. The Terraria client will connect to the Terre proxy which will then decide how to redirect you to one of your configured Terraria servers. In this setup, every Terraria server can be considered a "world". Terre allows you to switch between these servers resulting in a "multi-world" setup.
+
+It is also possible to have a single Terraria server behind Terre, if you want to setup a cross-play server or if you want to use one of the plugins. There is no limit to the number of Terraria servers that can be used, besides hardware limitations.
 
 ![](https://raw.githubusercontent.com/LanternPowered/Terre/master/wiki/terre-overview.svg)
 

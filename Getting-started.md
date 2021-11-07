@@ -21,6 +21,6 @@ __Note__: At this time, only snapshots versions are available. The application i
     │  └─ latest.log
     ├─ plugins/
     ├─ terre.jar
-    └─ start.bat
+    └─ start.sh
     ```
  6. You can now stop Terre by executing the `shutdown` command in the Terre console, or by pressing `Ctrl-C`. You can now start configuring Terre.

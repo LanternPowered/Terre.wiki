@@ -17,4 +17,5 @@ Now that you know what Terre is and have a basic understanding of how it works, 
 * Setting up a multi-world server
 * Setting up a cross-play server (desktop + mobile)
 * [Commands](https://github.com/LanternPowered/Terre/wiki/Commands)
+* [Portals](https://github.com/LanternPowered/Terre/wiki/Portals)
 * Developing plugins

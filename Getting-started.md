@@ -1,5 +1,5 @@
 ## Installing Java
-Terre requires [Java](https://www.oracle.com/java/technologies/downloads/) 16 or newer to run, so make sure that you have it installed. You will additionally need to setup the `PATH` environment variable for Java or use a full path later on.
+Terre requires [Java](https://www.oracle.com/java/technologies/downloads/) 17 or newer to run, so make sure that you have it installed. You will additionally need to setup the `PATH` environment variable for Java or use a full path later on.
 
 ## Downloading and running Terre
 __Note__: At this time, only snapshots versions are available. The application is still a WIP and can cause some problems. **Use at your own risk**, we are not responsible for lost player and or world data, make sure to create backups before testing. If you encounter any issues, please open a ticket on the [issue tracker](https://github.com/LanternPowered/Terre/issues).

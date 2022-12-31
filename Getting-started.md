@@ -24,3 +24,11 @@ __Note__: At this time, only snapshots versions are available. The application i
     └─ start.sh
     ```
  6. You can now stop Terre by executing the `shutdown` command in the Terre console, or by pressing `Ctrl-C`. You can now start configuring Terre.
+
+## Supported Terraria versions
+* 1.4.0.5
+* 1.4.2.3
+* 1.4.4.1
+* 1.4.4.4
+* 1.4.4.5
+* 1.4.4.9

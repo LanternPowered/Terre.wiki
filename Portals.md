@@ -2,7 +2,7 @@
 The portals plugin allows portals to be created that can transport players between servers. The portals will take up a visual of projectiles in the game, or invisible if desired.
 
 ## Installing the plugin
-If you are not using the docker image to deploy terre, then you will also need to install the portals plugin first before you can install it. You can do this by downloading the jar from the latest [packages](https://github.com/LanternPowered/Terre/packages/1674491) and placing it in the plugins directory. Now you will need to restart terre and if installed correctly, you will see that it is loaded in the console output:
+If you are not using the docker image to deploy terre, then you will also need to install the portals plugin first before you can use it. You can do this by downloading the jar from the latest [packages](https://github.com/LanternPowered/Terre/packages/1674491) and placing it in the plugins directory. Now you will need to restart terre and if installed correctly, you will see that it is loaded in the console output:
 
 > ```Initializing Portals plugin!```
 

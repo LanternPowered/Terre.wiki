@@ -1,4 +1,4 @@
-## Config specification
+## Specification
 ```yaml
 proxy:
   # The name of the proxy that will be shown in the server list.

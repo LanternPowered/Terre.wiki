@@ -23,7 +23,7 @@ __Note__: At this time, only snapshots versions are available. The application i
     ├─ terre.jar
     └─ start.sh
     ```
- 6. You can now stop Terre by executing the `shutdown` command in the Terre console, or by pressing `Ctrl-C`. You can now start [configuring](https://github.com/LanternPowered/Terre/wiki/Config) Terre.
+ 6. You can now stop Terre by executing the `shutdown` command in the Terre console, or by pressing `Ctrl-C`. You can now start [configuring](https://github.com/LanternPowered/Terre/wiki/Configuration) Terre.
 
 ## Supported Terraria versions
 * 1.4.0.5

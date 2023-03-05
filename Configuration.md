@@ -12,6 +12,8 @@ proxy:
   # The maximum amount of players that are allowed to join simultaneously. If set to -1, 
   # players can join as long that backing servers have empty slots.
   maxPlayers: -1
+  # If HAProxy support is enabled, all clients should go through the HAProxy when enabled.
+  haProxy: false
   # The servers that can be connected to through the proxy. When adding a server it is required 
   # to specify the name and address to connect to it. And if necessary a password. Setting 
   # allowAutoJoin to true allows players to automatically connect to this server when connecting 

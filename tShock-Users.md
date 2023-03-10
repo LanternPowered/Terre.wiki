@@ -1,4 +1,4 @@
-## tShock users?
+## tShock Users?
 
 WIP: Currently no downloads available, still need to figure out how to distribute extra dependencies.
 

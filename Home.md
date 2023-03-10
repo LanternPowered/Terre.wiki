@@ -19,5 +19,5 @@ Now that you know what Terre is and have a basic understanding of how it works, 
 * [Commands](https://github.com/LanternPowered/Terre/wiki/Commands)
 * [Configuration](https://github.com/LanternPowered/Terre/wiki/Configuration)
 * [Portals](https://github.com/LanternPowered/Terre/wiki/Portals)
-* [tShock users](https://github.com/LanternPowered/Terre/wiki/tShock-users)
+* [tShock Users](https://github.com/LanternPowered/Terre/wiki/tShock-users)
 * Developing plugins

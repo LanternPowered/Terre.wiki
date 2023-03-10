@@ -2,7 +2,7 @@
 
 WIP: Currently no downloads available, still need to figure out how to distribute extra dependencies.
 
-The tShock users plugin improves compatibility with [tShock](https://github.com/Pryaxis/TShock) as backing servers.
+The tShock users plugin improves compatibility with [tShock](https://github.com/Pryaxis/TShock) as backing servers. The plugin does not have any commands by itself and completely relies on the tShock commands and their output.
 
 Features:
 - Permissions hook into the tShock user and group system. This means that permissions in the database are shared with the proxy.
@@ -12,6 +12,7 @@ Features:
 Requirements:
 - UUID login is enabled on the tShock servers, this can be disabled on proxy level. The plugin depends on the UUID login on tShock servers to avoid needing to login again when switching between servers.
 - All backing servers must be tShock and all of them need to be connected to the same database. This means that all the character data is shared between the servers.
+- Users need permission to the `/logout` command. This command is used to force a save of the server side characters.
 
 ## Configuration
 ```yaml

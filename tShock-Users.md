@@ -1,7 +1,5 @@
 ## tShock Users?
 
-WIP: Currently no downloads available, still need to figure out how to distribute extra dependencies.
-
 The tShock users plugin improves compatibility with [tShock](https://github.com/Pryaxis/TShock) as backing servers. The plugin does not have any commands by itself and completely relies on the tShock commands and their output.
 
 Features:

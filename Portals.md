@@ -23,6 +23,12 @@ Creating the portals is all done using commands:
 /portal delete <name>
 ```
 
+## Permissions
+The following permissions can be used if a permission plugin is installed (like tshock-users).
+```
+portals.command.portal - gives access to the /portal command
+```
+
 ### Examples
 ```
 # Create a lunar portal at the current position to the survival server

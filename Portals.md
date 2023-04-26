@@ -26,7 +26,8 @@ Creating the portals is all done using commands:
 ## Permissions
 The following permissions can be used if a permission plugin is installed (like tshock-users).
 ```
-portals.command.portal - gives access to the /portal command
+# Gives access to the /portal command
+portals.command.portal
 ```
 
 ### Examples

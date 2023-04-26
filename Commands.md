@@ -6,6 +6,7 @@ The following command allows you to connect to a specific server on the proxy. T
 ```
 
 ## Permissions
+The following permissions can be used a permissions pugin is installed, like [tshock-users](https://github.com/LanternPowered/Terre/wiki/tShock-Users).
 ```
 # Allows you to /connect to all servers unless overridden for a specific server
 terre.command.connect

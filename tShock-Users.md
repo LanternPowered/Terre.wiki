@@ -3,7 +3,7 @@
 The tShock users plugin improves compatibility with [tShock](https://github.com/Pryaxis/TShock) as backing servers. The plugin does not have any commands by itself and completely relies on the tShock commands and their output.
 
 Features:
-- Permissions hook into the tShock user and group system. This means that permissions in the database are shared with the proxy.
+- Permissions hook into the tShock user and group system. This means that permissions in the database are shared with the proxy. Permissions need to be configured through a tShock server.
 - Server side characters that are shared between tShock servers can seamlessly switch between servers.
 - Only need to login the first time joining the proxy if UUID login is disabled.
 
